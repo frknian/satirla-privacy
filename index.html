@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satırla — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #FAF6ED;
+      --surface: #F1E8D5;
+      --text: #2C241B;
+      --muted: #6E6254;
+      --accent: #B77950;
+      --border: #E0D4BE;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141417;
+        --surface: #1F1E22;
+        --text: #F2EDE4;
+        --muted: #A99F92;
+        --accent: #D2956C;
+        --border: #302D2A;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0; font-size: 1.75rem; }
+    .sub { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
+    .lang-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .lang-btn:hover { border-color: var(--accent); }
+    h2 { margin-top: 28px; font-size: 1.2rem; color: var(--accent); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="tr"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Satırla</h1>
+        <div class="sub" data-lang="tr">Gizlilik Politikası • Son güncelleme: 14 Aralık 2026</div>
+        <div class="sub" data-lang="en">Privacy Policy • Last updated: December 14, 2026</div>
+      </div>
+      <button class="lang-btn" id="toggleLang" type="button">English</button>
+    </header>
+
+    <main data-lang="tr">
+      <div class="box">
+        <strong>Özet:</strong> Satırla sunucusuz ve yerel öncelikli (local-first) bir uygulamadır. Zorunlu hesap, reklam veya analitik izleyici yoktur. Yalnızca isteğe bağlı Satırla Pro aboneliği için satın alma bilgisi işlenir (bkz. bölüm 3). Kitaplarınız, notlarınız ve çalışma verileriniz yalnızca cihazınızda saklanır.
+      </div>
+
+      <h2>1. Geliştirici Tarafından Toplanan Veriler</h2>
+      <p>Satırla geliştiricisinin işlettiği herhangi bir sunucu veya bulut veritabanı yoktur. Ad, e-posta, konum, kullanım analitiği veya kitap içeriği toplanmaz ve hiçbir veri satılmaz. Abonelik doğrulama verileri aşağıda açıklanan hizmet sağlayıcıda tutulur.</p>
+
+      <h2>2. İsteğe Bağlı Ağ İstekleri (Çeviri ve Sözlük)</h2>
+      <ul>
+        <li><strong>Çevrimiçi çeviri ve sözlük:</strong> "Yalnızca Çevrimdışı" modu kapalıyken bir kelime, cümle veya paragrafa dokunduğunuzda yalnızca seçtiğiniz metin parçası anlık çeviri ve İngilizce tanım/IPA bilgisi için HTTPS üzerinden üçüncü taraf servislere (Google çeviri uç noktası ve dictionaryapi.dev) gönderilir.</li>
+        <li><strong>Yalnızca Çevrimdışı Modu:</strong> Ayarlar'dan "Yalnızca Çevrimdışı" modu açıldığında uygulama hiçbir ağ isteği yapmaz. Toplu kitap çevirisi, OCR ve dil algılama tamamen cihaz içinde (Google ML Kit) çalışır.</li>
+        <li><strong>Dil Paketleri:</strong> Çevrimdışı dil paketleri yalnızca sizin isteğinizle cihazınıza indirilir.</li>
+      </ul>
+
+      <h2>3. Satırla Pro Aboneliği (Google Play ve RevenueCat)</h2>
+      <p>Ödemeler Google Play tarafından alınır; kart bilgileriniz uygulamaya ulaşmaz. Aboneliği doğrulamak için RevenueCat, Inc. hizmeti kullanılır: rastgele üretilen anonim bir uygulama kullanıcı kimliği, Google Play satın alma bilgisi ve temel cihaz bilgisi (işletim sistemi, uygulama sürümü, ülke) işlenir. Kitap içeriği, notlar ve çeviriler gönderilmez. "Yalnızca Çevrimdışı" modda bu servise bağlanılmaz. Ayrıntı: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+      <p id="delete"><strong>Veri silme:</strong> Uygulamada hesap yoktur. Cihazdaki veriler uygulamayı kaldırınca silinir. Satın alma kaydınızın silinmesini <a href="mailto:satirlacev@gmail.com">satirlacev@gmail.com</a> adresine Google Play sipariş numaranızı yazarak isteyebilirsiniz; talep 30 gün içinde yanıtlanır. Yasal olarak saklanması gereken ödeme kayıtları Google Play'de kalır.</p>
+
+      <h2>4. Uygulama İzinleri</h2>
+      <ul>
+        <li><strong>İnternet ve Ağ Durumu (INTERNET, ACCESS_NETWORK_STATE):</strong> İsteğe bağlı çevrimiçi çeviri, sözlük tanımı ve çevrimdışı dil paketi indirme için kullanılır.</li>
+        <li><strong>Bildirimler (POST_NOTIFICATIONS):</strong> Yalnızca sizin etkinleştirdiğiniz günlük tekrar hatırlatması ve kitap çevirisinin tamamlandığını bildirmek için kullanılır. Bildirimlerde kitap içeriği yer almaz.</li>
+        <li><strong>Mikrofon (RECORD_AUDIO):</strong> Tamamen isteğe bağlıdır; yalnızca kelime panelinde "Telaffuz dene" seçeneğine bastığınızda istenir. Ses yalnızca cihaz içi konuşma tanıma (Android 12+) ile işlenir; kaydedilmez ve cihaz dışına gönderilmez.</li>
+      </ul>
+
+      <h2>5. Yerel Veriler, Yedekleme ve Eşitleme</h2>
+      <ul>
+        <li>Kitap dosyalarınız, kelime defteriniz, vurgularınız ve çalışma geçmişiniz uygulamanın cihaz içi özel depolamasında tutulur. Android otomatik bulut yedeklemesi (<code>allowBackup</code>) kapalıdır.</li>
+        <li><strong>Elle Yedekleme ve Klasör Eşitleme:</strong> Yedekleme veya eşitleme klasörü seçerseniz defter ve çalışma verileriniz yalnızca sizin seçtiğiniz konuma (SAF) şifresiz ZIP/JSON olarak yazılır. Seçtiğiniz klasör üçüncü taraf bir bulut servisiyle (ör. Google Drive) eşitleniyorsa o hizmetin gizlilik koşulları geçerlidir.</li>
+      </ul>
+
+      <h2>6. Çocukların Gizliliği</h2>
+      <p>Uygulama 13 yaş altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p>
+
+      <h2>7. İletişim</h2>
+      <p>Gizlilik politikasıyla ilgili sorularınız ve destek için bize <a href="mailto:satirlacev@gmail.com">satirlacev@gmail.com</a> adresinden ulaşabilirsiniz.</p>
+    </main>
+
+    <main data-lang="en">
+      <div class="box">
+        <strong>Summary:</strong> Satırla is a serverless, local-first app. There are no accounts, no ads, and no analytics trackers. Purchase information is processed only for the optional Satırla Pro subscription (see section 3). Your books, notes, and study progress stay on your device.
+      </div>
+
+      <h2>1. Data Collected by the Developer</h2>
+      <p>Satırla does not operate any backend servers or cloud databases. No names, email addresses, location data, analytics, or book contents are collected, and no data is sold. Subscription verification data is held by the service provider described below.</p>
+
+      <h2>2. Optional Network Requests (Translation & Dictionary)</h2>
+      <ul>
+        <li><strong>Online translation & definitions:</strong> When "Offline-Only" mode is off and you tap a word, sentence, or paragraph, only the selected text snippet is sent over HTTPS to third-party endpoints (Google Translate and dictionaryapi.dev) to return translations and English definitions/IPA.</li>
+        <li><strong>Offline-Only Mode:</strong> When enabled in Settings, the app makes zero network requests. Whole-book translation, OCR, and language detection run entirely on-device via Google ML Kit.</li>
+        <li><strong>Language Packs:</strong> Offline language models are downloaded only when you explicitly request them.</li>
+      </ul>
+
+      <h2>3. Satırla Pro Subscription (Google Play and RevenueCat)</h2>
+      <p>Payments are handled by Google Play; your card details never reach the app. To verify subscriptions we use RevenueCat, Inc., which processes a randomly generated anonymous app user ID, Google Play purchase information and basic device information (operating system, app version, country). Book contents, notes and translations are never sent. The app does not contact this service in "Offline-Only" mode. See <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+      <p><strong>Data deletion:</strong> There are no accounts. On-device data is removed when you uninstall the app. To have your purchase record deleted, email <a href="mailto:satirlacev@gmail.com">satirlacev@gmail.com</a> with your Google Play order number; requests are answered within 30 days. Payment records that must legally be kept remain with Google Play.</p>
+
+      <h2>4. App Permissions</h2>
+      <ul>
+        <li><strong>Internet & Network State (INTERNET, ACCESS_NETWORK_STATE):</strong> Used only for optional online translations, dictionary lookups, and downloading offline language packs.</li>
+        <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Used only for optional daily study reminders and book translation completion notices. Notifications never contain book content.</li>
+        <li><strong>Microphone (RECORD_AUDIO):</strong> Completely optional; requested only when you tap "Practice pronunciation" in the word panel. Audio is processed using Android's on-device speech recognizer (Android 12+), is never recorded, and never leaves your device.</li>
+      </ul>
+
+      <h2>5. Local Data, Backup & Sync</h2>
+      <ul>
+        <li>Your imported books, notebook entries, highlights, and study logs are stored locally in the app's private storage. Android Auto Backup (<code>allowBackup</code>) is disabled.</li>
+        <li><strong>Manual Backup & Folder Sync:</strong> If you choose a backup file or sync folder via Android's Storage Access Framework, your notebook and study data are written only to the location you select (unencrypted). If that folder is synced by a third-party cloud app (such as Google Drive), that service's privacy policy applies.</li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>Satırla is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+
+      <h2>7. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, or for support, contact us at <a href="mailto:satirlacev@gmail.com">satirlacev@gmail.com</a>.</p>
+    </main>
+
+    <footer>
+      Satırla • Package: <code>com.furkan.kitapceviri</code>
+    </footer>
+  </div>
+  <script>
+    const btn = document.getElementById("toggleLang");
+    btn.addEventListener("click", () => {
+      const isEn = document.body.classList.toggle("en");
+      document.documentElement.lang = isEn ? "en" : "tr";
+      btn.textContent = isEn ? "Türkçe" : "English";
+    });
+  </script>
+</body>
+</html>
